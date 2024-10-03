@@ -1,1 +1,5 @@
 Welcome to the FVPE3 wiki!
+
+Use the side bar for commands and additional information.
+
+Firiona Vie Project Server Discord: https://discord.gg/xnj37T5zfS
