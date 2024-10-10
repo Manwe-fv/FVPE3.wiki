@@ -1,3 +1,4 @@
+![FVPE3](http://amaneq.com/home/wp-content/uploads/2024/10/fvpe3.webp)
 Welcome to the FVPE3 wiki!
 
 Use the side bar for commands and additional information.
