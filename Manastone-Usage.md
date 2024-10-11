@@ -1,1 +1,8 @@
-test
+| Setting                             | Description                                                                                   | Values                    | Example                                 |
+|-------------------------------------|-----------------------------------------------------------------------------------------------|---------------------------|-----------------------------------------|
+| **Manastone Enabled (On/Off)**      | Enables or disables the automatic use of the Manastone.                                       | On or Off                 | `Manastone Enabled (On/Off)=On`         |
+| **Min HP**                          | The minimum health percentage required to use the Manastone.                                  | Integer between 0 and 100 | `Min HP=75`                             |
+| **Out of Combat MinMana**           | The mana percentage below which the Manastone will be used when out of combat.                | Integer between 0 and 100 | `Out of Combat MinMana=85`              |
+| **Use in Combat (On/Off)**          | Enables or disables the use of the Manastone during combat.                                   | On or Off                 | `Use in Combat (On/Off)=Off`            |
+| **In Combat MinMana**               | The mana percentage below which the Manastone will be used during combat (if enabled).        | Integer between 0 and 100 | `In Combat MinMana=40`                  |
+| **DelayBetweenLoops (in milliseconds)** | The delay between each use of the Manastone when it is being used repeatedly.             | Integer (milliseconds)    | `DelayBetweenLoops (in milliseconds)=0` |
