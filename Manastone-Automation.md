@@ -10,12 +10,9 @@ The `check_Manastone` function automates the use of the Manastone item based on 
 - [INI File Configuration](#ini-file-configuration)
   - [Example INI Settings](#example-ini-settings)
 - [Functionality Details](#functionality-details)
+- [Examples](#examples)
   - [In-Combat Usage](#in-combat-usage)
   - [Out-of-Combat Usage](#out-of-combat-usage)
-- [Examples](#examples)
-  - [Example 1: Out of Combat](#example-1-out-of-combat)
-  - [Example 2: In Combat with Use in Combat Off](#example-2-in-combat-with-use-in-combat-off)
-  - [Example 3: In Combat with Use in Combat On](#example-3-in-combat-with-use-in-combat-on)
 - [Additional Notes](#additional-notes)
 
 ---
@@ -49,6 +46,8 @@ DelayBetweenLoops (in milliseconds)=0<br>
 | **Use in Combat (On/Off)**          | Enables or disables the use of the Manastone during combat.                                   | On or Off                 | `Use in Combat (On/Off)=Off`            |
 | **In Combat MinMana**               | The mana percentage below which the Manastone will be used during combat (if enabled).        | Integer between 0 and 100 | `In Combat MinMana=40`                  |
 | **DelayBetweenLoops (in milliseconds)** | The delay between each use of the Manastone when it is being used repeatedly.             | Integer (milliseconds)    | `DelayBetweenLoops (in milliseconds)=0` |
+
+## Examples
 
 ### In-Combat Usage
 
