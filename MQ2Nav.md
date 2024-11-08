@@ -15,8 +15,9 @@
 
 2. Confirm that MQ2Nav is loaded. You should see a message indicating that the plugin has successfully loaded. You should also see a window called "MQ2Nav Tools"
 
+![Navmesh ui](http://amaneq.com/home/wp-content/uploads/2024/11/navmesh1.png)
 
-## Step 3: Basic MQ2Nav Commands
+## Basic MQ2Nav Commands
 
 Once MQ2Nav is enabled, you can use the following commands to navigate, control settings, and interact with the MQ2Nav plugin in-game. Below is a list of essential MQ2Nav commands and their functions.
 
