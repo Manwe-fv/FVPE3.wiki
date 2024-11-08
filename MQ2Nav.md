@@ -5,7 +5,7 @@
 ## Step 1: Download and Place NavMeshes
 
 1. Download the **NavMeshes** from [this link](https://drive.google.com/file/d/1oRy4zfmMX3BMaKiKvPNTOjuXkqt2B5Zr/view?usp=sharing).
-2. Once downloaded, place the `.nav` files into the `MQ2Nav` folder within your MacroQuest directory. The path should look like this:
+2. Once downloaded, place the `.navmesh` files into the `MQ2Nav` folder within your MacroQuest directory. The path should look like this:
 
 `MacroQuest\resources\MQ2Nav`
 
