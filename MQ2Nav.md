@@ -36,6 +36,8 @@ Once MQ2Nav is enabled, you can use the following commands to navigate, control 
 | `/nav ui`                  | Opens the MQ2Nav UI window for advanced configuration and navigation settings.                                           |
 | `/nav mapclick`            | Toggles navigation to a point clicked on the in-game map.                                                               |
 | `/nav mesh`                | Displays mesh generation options, allowing you to load, build, or manage navigation meshes directly.                     |
+| `/nav waypoint <waypoint>` | Creates a new navigation path to the specified waypoint. Replace `<waypoint>` with the desired waypoint name.            |
+| `/nav wp <waypoint>`       | A shorthand command for `/nav waypoint <waypoint>` to create a path to the specified waypoint.                           |
 
 ### Using MQ2Nav Commands
 
@@ -52,7 +54,18 @@ Once MQ2Nav is enabled, you can use the following commands to navigate, control 
      ```
    - Replace `<x>`, `<y>`, and optionally `<z>` with the coordinates.
 
-3. **Pause and Resume Navigation**
+3. **Create a Navigation Path to a Waypoint**
+   - To create a new navigation path to a specific waypoint, use:
+     ```
+     /nav waypoint <waypoint>
+     ```
+   - You can also use the shorthand version:
+     ```
+     /nav wp <waypoint>
+     ```
+   - Replace `<waypoint>` with the name of the waypoint you want to navigate to.
+
+4. **Pause and Resume Navigation**
    - Pause navigation at any time with:
      ```
      /nav pause
@@ -62,32 +75,32 @@ Once MQ2Nav is enabled, you can use the following commands to navigate, control 
      /nav resume
      ```
 
-4. **Stop Navigation**
+5. **Stop Navigation**
    - To stop navigation immediately, use:
      ```
      /nav stop
      ```
 
-5. **Adjust Navigation Delay**
+6. **Adjust Navigation Delay**
    - To set a delay before navigation begins, use:
      ```
      /nav delay <seconds>
      ```
    - Replace `<seconds>` with the desired delay time in seconds.
 
-6. **Open Navigation UI**
+7. **Open Navigation UI**
    - For more detailed configuration and settings, open the navigation UI with:
      ```
      /nav ui
      ```
 
-7. **Reload Navigation Mesh Files**
+8. **Reload Navigation Mesh Files**
    - To refresh all loaded navigation mesh files, use:
      ```
      /nav reload
      ```
 
-8. **Toggle Map Click Navigation**
+9. **Toggle Map Click Navigation**
    - You can navigate to a location clicked on the in-game map by toggling this option with:
      ```
      /nav mapclick
@@ -97,4 +110,7 @@ Once MQ2Nav is enabled, you can use the following commands to navigate, control 
 
 - **Mesh Options:** Use `/nav mesh` to access options for loading, building, or managing navigation meshes directly within MQ2Nav.
 - **Log Custom Messages:** For debugging or logging, use `/nav log <message>` to write a custom message to the MQ2Nav log file.
-- **Hide Overlay:** If you want to hide the navigation overlay, use:
+- **Hide Overlay:** If you want to hide the navigation overlay, use: /nav hide
+
+
+
