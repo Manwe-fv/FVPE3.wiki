@@ -113,4 +113,8 @@ Once MQ2Nav is enabled, you can use the following commands to navigate, control 
 - **Hide Overlay:** If you want to hide the navigation overlay, use: /nav hide
 
 
+## References
+
+- [MQ2Nav Command Reference](https://github.com/brainiac/MQ2Nav/wiki/Command%20Reference)
+
 
