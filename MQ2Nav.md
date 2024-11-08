@@ -108,7 +108,6 @@ Once MQ2Nav is enabled, you can use the following commands to navigate, control 
 
 ### Additional Notes
 
-- **Mesh Options:** Use `/nav mesh` to access options for loading, building, or managing navigation meshes directly within MQ2Nav.
 - **Log Custom Messages:** For debugging or logging, use `/nav log <message>` to write a custom message to the MQ2Nav log file.
 - **Hide Overlay:** If you want to hide the navigation overlay, use: /nav hide
 
