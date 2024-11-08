@@ -26,7 +26,7 @@ After enabling MQ2Nav, you can use the following basic commands in-game to navig
 | `/nav stop`           | Stops any current navigation.                                                                |
 | `/nav reload`         | Reloads all navigation mesh files.                                                           |
 | `/nav target`         | Starts navigation to the currently selected target.                                          |
-| `/nav loc x y`        | Navigates to specific coordinates (replace `x` and `y` with the desired coordinates).        |
+| `/nav loc y x z`        | Navigates to specific coordinates (replace `x` and `y` with the desired coordinates).        |
 | `/nav hide`           | Hides the MQ2Nav overlay.                                                                    |
 | `/nav ui`             | Opens the MQ2Nav UI window for more advanced options.                                        |
 
