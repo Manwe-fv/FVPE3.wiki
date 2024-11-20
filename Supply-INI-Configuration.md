@@ -29,11 +29,12 @@ Each line in the `[Supply]` section should follow this format:
 
 Below is an example configuration for the `[Supply]` section:
 
-`ini
+```ini
 [Supply]
 Supply=Cooked Turkey|Endless Turkeys|10s|8|10
 Supply=Lava Orb|Summon: Lava Orb|10s|8|10
-Supply=Summoned: Large Modulation Shard|Large Modulation Shard|10s|1`
+Supply=Summoned: Large Modulation Shard|Large Modulation Shard|10s|1
+```
 
 ## Explanation of Examples
 
