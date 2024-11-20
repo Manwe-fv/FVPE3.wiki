@@ -33,4 +33,36 @@ Below is an example configuration for the `[Supply]` section:
 [Supply]
 Supply=Cooked Turkey|Endless Turkeys|10s|8|10
 Supply=Lava Orb|Summon: Lava Orb|10s|8|10
-Supply=Summoned: Large Modulation Shard|Large Modulation Shard|10s|1
+Supply=Summoned: Large Modulation Shard|Large Modulation Shard|10s|1'''
+
+## Explanation of Examples
+
+### Cooked Turkey
+- Creates **Cooked Turkey** using the **Endless Turkeys** spell.
+- Retries every 10 seconds if needed.
+- Uses spell gem slot **8**.
+- Ensures a supply of **10 turkeys** in the inventory.
+
+### Lava Orb
+- Summons **Lava Orb** using the spell **Summon: Lava Orb**.
+- Retries every 10 seconds.
+- Uses spell gem slot **8**.
+- Keeps **10 orbs** in the inventory.
+
+### Large Modulation Shard
+- Summons **Large Modulation Shard** using the spell **Large Modulation Shard**.
+- Retries every 10 seconds.
+- No gem slot specified, as the spell does not need to be memorized.
+
+---
+
+## Setup Instructions
+
+### Add Subroutine
+- Add the `check_Supply` subroutine to your `e3 Includes/e3_Basics.inc` file.
+
+### Update Advanced Settings
+- Add the following to your character's `Advanced Settings.ini` file:
+  ```ini
+  MAG Function#10=check_Supply
+
