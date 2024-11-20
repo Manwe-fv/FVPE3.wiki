@@ -18,7 +18,7 @@ Each line in the `[Supply]` section should follow this format:
 | Parameter    | Description                                                                                                  |
 |--------------|--------------------------------------------------------------------------------------------------------------|
 | `ItemName`   | The name of the item to create.                                                                              |
-| `SpellName`  | The name of the spell/ability/item used to create the item. For AAs, use the **alt ID** of the ability. *Note* You still must give a gem number even if using an ability or item. This will be ignored and will not disrupt your spell sets.        |
+| `SpellName`  | The name of the spell/ability/item used to create the item. For AAs, use the **alt ID** of the ability. *Note*: You must give a gem number if using an item. This will be ignored and will not disrupt your spell sets.        |
 | `RetryTime`  | The time (in seconds) to wait before retrying if the item is not created.                                    |
 | `GemSlot`    | The spell gem slot to use for the spell. If the spell does not need to be memorized, leave this field blank.  |
 | `Quantity`   | The number of the item to keep in your inventory. If a quantity is not given, it will default to one.                                                            |
