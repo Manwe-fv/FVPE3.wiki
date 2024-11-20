@@ -1,5 +1,7 @@
 # Supply INI Configuration
 
+*********WARNING***: Using MQ2BardSwap with Supply has been known to cause disconnects. We will eventually create a workaround for this. - 11/20/24******
+
 The **Supply** section in your character's INI file allows you to automate the creation of specific items when they are needed. This is particularly useful for summoning consumables or other items required during gameplay.
 
 ## Overview
