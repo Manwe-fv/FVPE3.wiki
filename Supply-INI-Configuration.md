@@ -41,7 +41,7 @@ Supply=Summoned: Large Modulation Shard|Large Modulation Shard|10s|1
 ### Cooked Turkey
 - Creates **Cooked Turkey** using the **Endless Turkeys** spell.
 - Retries every 10 seconds if needed.
-- Uses spell gem slot **8**.
+- Gem slot is given, but will not be used.
 - Ensures a supply of **10 turkeys** in the inventory.
 
 ### Lava Orb
@@ -57,13 +57,13 @@ Supply=Summoned: Large Modulation Shard|Large Modulation Shard|10s|1
 
 ---
 
-## Setup Instructions
+## Notes
 
-### Add Subroutine
-- Add the `check_Supply` subroutine to your `e3 Includes/e3_Basics.inc` file.
+- Ensure that the gem slot you specify matches a valid spell slot for the character.
+- If an item is **Lore**, you cannot specify a quantity greater than one (except for specific exceptions, like Modulation Shards).
+- The bot requires at least **60% health** and **60% mana** to cast supply spells.
+- This setup automates item creation efficiently, ensuring your character always has the necessary supplies during gameplay.
 
-### Update Advanced Settings
-- Add the following to your character's `Advanced Settings.ini` file:
-  ```ini
-  MAG Function#10=check_Supply
+
+
 
