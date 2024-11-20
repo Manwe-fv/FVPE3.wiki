@@ -59,55 +59,22 @@ Supply=Summoned: Large Modulation Shard|Large Modulation Shard|10s|1
 
 ## Conditions for Supply to Start
 
-The supply creation process will only begin when all the following conditions are met. If any condition fails, the supply process will not start or will terminate early:
+The supply creation process will only begin when all the following conditions are met. If any condition fails, the supply process will not start or will terminate early.
 
-1. **Not Waiting for Resurrection**
-   - Supply will not start if the character is flagged as waiting for resurrection.
-   - Checked with: `${Waiting4Rez}`
-
-2. **No Resurrection Sickness**
-   - The character must not have the "Resurrection Sickness" buff.
-   - Checked with: `${Me.Buff[Resurrection Sickness]}`
-
-3. **Character is Alive**
-   - Extra checks are performed to confirm the character is not dead.
-   - Checked with: `/call check_AmIDead`
-
-4. **Spell, Item, or Ability Defined in the INI**
-   - The character's INI file must have at least one spell, item, or ability listed under the `[Supply]` section.
-   - Checked with: `${SupplyEnabled}`
-
-5. **Cursor is Clear**
-   - The cursor must not already have an item on it.
-   - Checked with: `${Cursor.ID}`
-
-6. **Not in a Debuffed or Combat State**
-   - The character's combat state must not be **DEBUFFED** or **COMBAT**.
-   - Checked with: `${Me.CombatState.Equal[DEBUFFED]}` and `${Me.CombatState.Equal[COMBAT]}`
-
-7. **Not Invisible**
-   - The character must not be invisible.
-   - Checked with: `${Me.Invis}`
-
-8. **Not Moving**
-   - The character must be stationary.
-   - Checked with: `${Me.Moving}`
-
-9. **Not Actively in Combat**
-   - The character must not be actively engaged in combat.
-   - Checked with: `${Me.Combat}`
-
-10. **Not Assisting Another Character**
-    - The character must not be assisting another player or NPC.
-    - Checked with: `${Assisting}`
-
-11. **No Aggro**
-    - The character must not have any aggro.
-    - Checked with: `${Me.PctAggro} > 0`
-
-12. **Sufficient Health and Mana**
-    - The character must have at least **60% health** and **60% mana**.
-    - Checked with: `${Me.PctMana} >= 60 && ${Me.PctHPs} >= 60`
+| **Condition**                         | **Description**                                                                                  | **Check**                                                   |
+|---------------------------------------|--------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| **Not Waiting for Resurrection**      | Supply will not start if the character is flagged as waiting for resurrection.                  | `${Waiting4Rez}`                                            |
+| **No Resurrection Sickness**          | The character must not have the "Resurrection Sickness" buff.                                   | `${Me.Buff[Resurrection Sickness]}`                        |
+| **Character is Alive**                | Extra checks are performed to confirm the character is not dead.                                | `/call check_AmIDead`                                       |
+| **Spell, Item, or Ability Defined**   | The character's INI file must have at least one spell, item, or ability listed under `[Supply]`. | `${SupplyEnabled}`                                          |
+| **Cursor is Clear**                   | The cursor must not already have an item on it.                                                 | `${Cursor.ID}`                                              |
+| **Not in a Debuffed or Combat State** | The character's combat state must not be **DEBUFFED** or **COMBAT**.                            | `${Me.CombatState.Equal[DEBUFFED]}` and `${Me.CombatState.Equal[COMBAT]}` |
+| **Not Invisible**                     | The character must not be invisible.                                                            | `${Me.Invis}`                                               |
+| **Not Moving**                        | The character must be stationary.                                                               | `${Me.Moving}`                                              |
+| **Not Actively in Combat**            | The character must not be actively engaged in combat.                                           | `${Me.Combat}`                                              |
+| **Not Assisting Another Character**   | The character must not be assisting another player or NPC.                                      | `${Assisting}`                                              |
+| **No Aggro**                          | The character must not have any aggro.                                                          | `${Me.PctAggro} > 0`                                        |
+| **Sufficient Health and Mana**        | The character must have at least **60% health** and **60% mana**.                               | `${Me.PctMana} >= 60 && ${Me.PctHPs} >= 60`                |
 
 ---
 
