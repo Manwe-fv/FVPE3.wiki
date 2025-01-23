@@ -1,4 +1,4 @@
-![FVPE3](http://amaneq.com/home/wp-content/uploads/2024/10/fvpe3-500x500-1.png)
+![FVPE3](https://amaneq.com/wp-content/uploads/2024/10/fvpe3-500x500-1.png)
 
 Welcome to the FVPE3 wiki!
 
